@@ -24,7 +24,7 @@ constexpr uint8_t PIN_LCD_RS = 32, PIN_LCD_E = 33, PIN_LCD_D4 = 25, PIN_LCD_D5 =
 // Parts not wired yet are switched off so the firmware runs without them.
 constexpr bool HAVE_LCD = false;        // set true once the LCD is wired
 constexpr bool HAVE_BUTTONS = false;    // set true once the buttons are wired; until then use s = start, x = stop
-constexpr bool AUTO_HOME = true;        // home at power-up; set false for the very first power-up (see README)
+constexpr bool AUTO_HOME = false;        // home at power-up; set false for the very first power-up (see README)
 
 // ---- motor and drive train ----------------------------------------------------
 constexpr int MOTOR_STEPS_PER_REV = 200;   // 1.8 degree stepper
